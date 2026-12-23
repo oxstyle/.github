@@ -26,9 +26,9 @@ Oxstyle lints CSS, SCSS, Sass and Less with Stylelint's rules, configuration fil
 | Repository | What it contains |
 | --- | --- |
 | [`oxstyle/oxstyle`](https://github.com/oxstyle/oxstyle) | The linter library, CLI, npm package and native language server |
-| [`editors/vscode`](https://github.com/oxstyle/oxstyle/tree/main/editors/vscode) | VS Code extension |
-| [`editors/zed`](https://github.com/oxstyle/oxstyle/tree/main/editors/zed) | Zed extension |
-| [`editors/nvim`](https://github.com/oxstyle/oxstyle/tree/main/editors/nvim) | Neovim plugin |
+| [`oxstyle/oxstyle-vscode`](https://github.com/oxstyle/oxstyle-vscode) | VS Code extension |
+| [`oxstyle/oxstyle-zed`](https://github.com/oxstyle/oxstyle-zed) | Zed extension |
+| [`oxstyle/oxstyle-nvim`](https://github.com/oxstyle/oxstyle-nvim) | Neovim plugin |
 
 ## Install
 
